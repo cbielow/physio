@@ -276,7 +276,7 @@ function show(i, say = true) {
   if (clock) { left = SECS; showLeft(); }
 }
 // ---------- Uhr ----------
-const SECS = 10;
+const SECS = 6;
 let clock = null, left = 0;
 const showLeft = () => { $("countdown").textContent = clock ? `⏱ noch ${left} Sekunden` : ""; };
 function startClock() {
